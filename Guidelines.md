@@ -1,3 +1,12 @@
+### Submission Instructions
+
+In order to simplify submissions and avoid any merge conflicts, it is recommended to create a separate branch for each chapter (considering that every preceptor is working on a separate chapter). A good template to follow would be to name the branch as **rahim/chapter-4**.
+
+1. Create a new branch by using: `git checkout -b <branch-name>`. If working on an existing branch, `use git checkout <branch-name>`. To check which branch you are on use: `git branch`. If the branch doesn't exist on the remote repository, push the branch using: `git push origin <branch-name>`
+2. Make your edits and edits, commit and push it to your branch using: `git add .`, `git commit -m 'commit comment'` followed by `git push origin <branch-name`.
+3. The changes will be pushed to the remote branch. This now should be followed by a pull request. Go to the remote repository and you'll be able to see a pull request option with your recent commit on your branch. Click to create pull request. One of the admin will merge it to the master and publish it using a release.
+4. It is better to always pull the latest changes from your master branch to your local branch using `git pull origin master`. In case of some structural change, this can prevent a major merge conflict.
+
 ### Avoiding Merge Conflicts:
 
 Since there are multiple contributors to this workbook, there are some best practices to be taken care of in order to avoid merge conflicts, which often arise when more than a single contributor is changing a line of code around the same time. Resolving it can become tedious.
