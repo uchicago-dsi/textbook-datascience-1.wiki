@@ -21,7 +21,7 @@ The taking care of the following set of steps, conflicts can be avoided:
 
 ### Notebook Structure:
 
-All notebooks or markdown files have to be placed under the textbook/content/ folder. The structure has been kept simple where each folder is a chapter whereas every subfolder within the numbered folder is the section. You can create further folders within these section folders to divide each section into sub-sections. 
+All notebooks or markdown files have to be placed under the textbook/ folder. The structure has been kept simple where each folder is a chapter whereas every subfolder within the numbered folder is the section. You can create further folders within these section folders to divide each section into sub-sections. 
 
 To display them on the book in an order, each file has to be linked on **_toc.yml** file under the textbook/ folder, which is the table of contents and structures the textbook according to the configuration given. The _toc.yml should be easy to understand and amend. However, it is recommended to have one admin to make those changes in order to avoid a major conflict catastrophe. If a file is not linked on _toc.yml, it won't build and publish. The textbook is divided into chapters, where each chapter has sections and each section can have further sub-sections. All the chapters, sections and sub-sections can be given a title in the table of contents. The root in the top is the first page of the textbook. It is better to read more about it on this [short document](https://jupyterbook.org/en/stable/structure/toc.html).
 
