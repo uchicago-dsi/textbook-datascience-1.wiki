@@ -107,7 +107,7 @@ Division where the result is rounded down to the nearest whole number
 
 ## Writing and Editing Workflow
 
-When you have a full draft written and are ready for comments, create a pull request from your branch to the dev branch. Then, send an email (or Slack message) to Amanda Jotte explaining what you have written and that it is ready to be added to the draft. She will merge it into the dev branch, edit the toc, and build the new draft. Then, she will send an email to the group explaining that a new chapter is ready for comments. 
+When you have a full draft written and are ready for comments, create a pull request from your branch to the dev branch and choose Amanda Jotte as your reviewer. She will merge it into the dev branch, edit the toc, and build the new draft. Then, she will send an email to the group explaining that a new chapter is ready for comments. 
 
 All comments should be written in the designated [Google Doc](https://drive.google.com/drive/folders/1VBqZA7PrlEtl89mOz2tj-LAy4WKii4FH?usp=drive_link) for that chapter. Comments will be discussed at the next Textbook Meeting. Please try to give collaborators enough time to read the draft and make comments before the meeting (at least one week).
 
