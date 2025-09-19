@@ -12,7 +12,7 @@ Introduction files should start with and h1 header containing the title of the c
 
 ```
 # Title
-** Author Name **
+*Author Name*
 ```
 
 Sections and subsections do not need to include the author's name unless each is written by a different author. No file should contain more than one h1 header.
