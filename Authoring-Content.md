@@ -85,7 +85,7 @@ Use proper references in text to help student navigate back to the algorithms or
 
 ## Glossary Files
 
-To include terms, functions, etc in the textbook glossary, you must include them in the chapter-specific `-glossary.md` and `-code-glossary.md` files. The format should be: h2 header, term, newline, definition, newline. For example, 
+To include terms, functions, etc in the textbook glossary, you must include them in the chapter-specific `-glossary.md` and `-code-glossary.md` files. For example: `chapter5-glossary.md` and `chapter5-code-glossary.md`. The format should be: h2 header, term, newline, definition, newline. For example, 
 
 ```
 ## `max(...)`
