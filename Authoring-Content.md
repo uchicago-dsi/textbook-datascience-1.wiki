@@ -31,8 +31,8 @@ The introduction to a chapter should acknowledge what the student has learned in
 
 In addition:
 
-- Any new terms introduced should be *bolded* and included in the chapter glossary file (see below).
-- **Italics** should be used for emphasis (not *bold* to distinguish emphasis from new terms).
+- Any new terms introduced should be **bolded** and included in the chapter glossary file (see below).
+- *Italics* should be used for emphasis (not **bold** to distinguish emphasis from new terms).
 - DataFrame should be written as DataFrame and not data frame, dataframe, etc.
 - Libraries should be written in all lowercase (ie `numpy`, `pandas`)
 - Libraries, function names, variable names, and other code should be written with backticks (ie `str.lower()`).
