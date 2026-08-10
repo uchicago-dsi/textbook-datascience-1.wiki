@@ -29,6 +29,23 @@ Each chapter should be written as if it is one long document and not multiple do
 
 The introduction to a chapter should acknowledge what the student has learned in the previous chapter and show the link between that and where we are going in the next chapter. It should also make it clear why the student should care about the topic being introduced. In the same way, the end of each chapter should help transition to the next chapter. Each section within a chapter should contain proper transitions as well.
 
+When references past or future chapters/sections link the relevant files without using absolute file paths whenever possible (in case we change the ordering). To do that use the following syntax to create a label associated with a heading:
+
+```
+(sec-data-frames)=
+# DataFrames
+```
+
+Then, use:
+
+```
+{ref}`Text for link goes here <sec-data-frames>`
+```
+
+to link to that heading.
+
+Be sure to always include 'sec' in your labels to ensure that these labels are distinguished from any glossary labels we create.
+
 In addition:
 
 - Any new terms introduced should be **bolded** and included in the chapter glossary file (see below).
