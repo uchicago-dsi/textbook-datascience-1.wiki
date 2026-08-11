@@ -54,7 +54,7 @@ In addition:
 - Libraries should be written in all lowercase (ie `numpy`, `pandas`)
 - Libraries, function names, variable names, and other code should be written with backticks (ie `np.array()`).
 - Functions and methods should be written with accompanying parentheses in text (ie. The function `np.array()` comes from the `numpy` library.)
-- In text, methods and attributes should be written starting with the dot operator to avoid students confusing, for example, `str` with a library like `pd`. (ie We can find the dimensions of a data frame using the attribute `.shape`.
+- In text, methods and attributes should be written starting with the dot operator to avoid students confusing, for example, `str` with a library like `pd`. (ie We can find the dimensions of a DataFrame using the attribute `.shape`.
 - Citations should be in footnotes and in MLA format.
 - Images should be centered and have captions that are also centered
 - When referring to past or future chapters/sections, capitalize Chapter or Section and use Section when referring to a subsection of a chapter (ie. Section 3.4) and Chapter when referring to a full chapter (ie Chapter 3).
