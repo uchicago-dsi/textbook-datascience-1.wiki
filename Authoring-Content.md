@@ -29,7 +29,7 @@ Each chapter should be written as if it is one long document and not multiple do
 
 The introduction to a chapter should acknowledge what the student has learned in the previous chapter and show the link between that and where we are going in the next chapter. It should also make it clear why the student should care about the topic being introduced. In the same way, the end of each chapter should help transition to the next chapter. Each section within a chapter should contain proper transitions as well.
 
-When references past or future chapters/sections link the relevant files without using absolute file paths whenever possible (in case we change the ordering). To do that use the following syntax to create a label associated with a heading:
+When referencing past or future chapters/sections link the relevant files without using absolute file paths whenever possible (in case we change the ordering). To do that use the following syntax to create a label associated with a heading:
 
 ```
 (sec-data-frames)=
@@ -54,6 +54,10 @@ In addition:
 - Libraries should be written in all lowercase (ie `numpy`, `pandas`)
 - Libraries, function names, variable names, and other code should be written with backticks (ie `str.lower()`).
 - Citations should be in footnotes and in MLA format.
+- Images should be centered and have captions that are also centered
+- When referring to past or future chapters/sections, capitalize Chapter or Section and use Section when referring to a subsection of a chapter (ie. Section 3.4) and Chapter when referring to a full chapter (ie Chapter 3).
+- If possible, use next chapter/section or previous chapter/section instead of the number (to reduce issues if new chapters are added)
+- When referring to sections within the same chapter, use relative paths to create links (more stable than absolute when within a chapter) or create a label as explained above.
 
 ## Special Content
 
