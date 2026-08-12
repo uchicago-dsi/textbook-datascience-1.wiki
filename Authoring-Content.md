@@ -56,7 +56,7 @@ In addition:
 - Functions and methods should be written with accompanying parentheses in text (ie. The function `np.array()` comes from the `numpy` library.)
 - In text, methods and attributes should be written starting with the dot operator to avoid students confusing, for example, `str` with a library like `pd`. (ie We can find the dimensions of a DataFrame using the attribute `.shape`.
 - Citations should be in footnotes and in MLA format.
-- Images should be centered and have captions that are also centered
+- Images should be centered and have captions that are also centered and written in *italics*
 - When referring to past or future chapters/sections, capitalize Chapter or Section and use Section when referring to a subsection of a chapter (ie. Section 3.4) and Chapter when referring to a full chapter (ie Chapter 3).
 - If possible, use next chapter/section or previous chapter/section instead of the number (to reduce issues if new chapters are added)
 - When referring to sections within the same chapter, use relative paths to create links (more stable than absolute when within a chapter) or create a label as explained above.
