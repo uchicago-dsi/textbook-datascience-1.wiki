@@ -192,13 +192,15 @@ Minor copyediting issues should be noted in the document but do not need to take
 
 ### Textbook Meetings
 
-Textbook Meetings are intended for editorial decisions, substantive discussion, resolving reviewer comments, identifying blockers, and assigning next steps.
+Textbook Meetings will generally be scheduled approximately once per month when there is sufficient completed work or substantive project business to discuss. Meetings may be canceled or rescheduled when there is not enough material to warrant a group meeting.
 
-Only drafts and revisions submitted by the established review deadline will be included on the meeting agenda. Work that is not ready for review will be moved to a later meeting rather than reviewed during the meeting without adequate preparation.
+Meeting dates do not determine assignment deadlines. Each assignment will have its own deadline, and authors should continue submitting work through GitHub as it is completed rather than waiting for the next Textbook Meeting.
 
-Authors should come to the meeting having reviewed comments on their work. Reviewers should complete their assigned reading and comments before the meeting.
+Drafts intended for collaborative discussion should normally be submitted at least one week before the meeting so collaborators have adequate time to review them.
 
-At the end of the discussion, the author and editor should have a clear understanding of the revisions that are required and the deadline for completing them.
+Textbook Meetings are intended for substantive editorial discussion, resolving reviewer comments, making decisions about organization or content, identifying blockers, and assigning next steps. They should not be used primarily for status updates.
+
+If an assignment is not completed by its deadline, the author should communicate with Amanda about the remaining work and an appropriate next step. Depending on the circumstances, the assignment may receive a revised deadline, be divided into smaller pieces, or be reassigned.
 
 ### Revising a Draft
 
