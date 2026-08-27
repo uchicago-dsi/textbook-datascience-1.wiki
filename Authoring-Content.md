@@ -48,7 +48,7 @@ Be sure to always include 'sec' in your labels to ensure that these labels are d
 
 In addition:
 
-- Any new terms introduced should be **bolded** and included in the chapter glossary file (see below).
+- Any new terms introduced should be **bolded** and included in the chapter glossary file (see below). Only include an item in a chapter glossary if that chapter is the canonical first introduction of the term or coding concept, unless the editor has approved a repeated glossary entry for a specific pedagogical reason.
 - *Italics* should be used for emphasis (not **bold** to distinguish emphasis from new terms).
 - DataFrame should be written as DataFrame and not data frame, dataframe, etc.
 - Libraries should be written in all lowercase (ie `numpy`, `pandas`)
@@ -106,6 +106,18 @@ When introducing proofs, theorems, algorithms, etc., use the appropriate instruc
 
 Use proper references in text to help student navigate back to the algorithms or equations used.
 
+## Continuity and First Introductions
+
+Before introducing a term, function, method, notation, dataset, or concept as new, search the existing textbook and glossary to determine whether it has already been introduced.
+
+If the concept has already been introduced, do not redefine it as new. Instead, use it directly, provide a brief reminder if needed, or link back to the relevant earlier section.
+
+Authors should review the prerequisite chapters or sections listed for their assignment before drafting. New chapters should be written with the assumption that students retain knowledge from earlier chapters unless a brief reminder is pedagogically useful.
+
+When a chapter introduces a genuinely new concept, term, function, method, or notation, that item should be added to the appropriate chapter glossary and recorded in the textbook continuity map as its canonical first introduction.
+
+If you discover that a concept appears to be introduced in multiple places, flag it for editorial review rather than choosing independently which definition should be canonical.
+
 ## Glossary Files
 
 To include terms, functions, etc in the textbook glossary, you must include them in the chapter-specific `-glossary.md` and `-code-glossary.md` files. For example: `chapter5-glossary.md` and `chapter5-code-glossary.md`. The format should be: h2 header, term, newline, definition, newline. For example, 
@@ -130,11 +142,89 @@ Division where the result is rounded down to the nearest whole number
 
 ## Writing and Editing Workflow
 
-When you have a full draft written and are ready for comments, create a pull request from your branch to the dev branch and choose Amanda Jotte as your reviewer. She will merge it into the dev branch, edit the toc, and build the new draft. Then, she will send an email to the group explaining that a new chapter is ready for comments. 
+Textbook work is completed through a cycle of drafting, editorial review, collaborative review, and revision. Assignments and deadlines will be tracked on the GitHub Project Board.
 
-All comments should be written in the designated [Google Doc](https://drive.google.com/drive/folders/1VBqZA7PrlEtl89mOz2tj-LAy4WKii4FH?usp=drive_link) for that chapter. Comments will be discussed at the next Textbook Meeting. Please try to give collaborators enough time to read the draft and make comments before the meeting (at least one week).
+### Writing an Initial Draft
 
-After the meeting, you should address comments and create another pull request with any changes made to your chapter. These edits will be reviewed at the next meeting along with any newly written chapters.
+Before beginning an assignment:
+
+1. Review the description and requirements of the assigned GitHub issue
+2. Review the relevant prerequisite chapters or sections and consult the Textbook Continuity Map
+3. Check the existing textbook and glossaries before introducing terms, functions, methods, notation, or concepts as new
+4. Create a branch for your work
+
+Unless otherwise specified in the assignment, a complete first draft should:
+
+- include all sections described in the assignment
+- follow the style and formatting guidelines on this page
+- include appropriate transitions between sections
+- include citations and references where needed
+- include chapter glossary entries for terms and coding concepts that are introduced for the first time
+- be written in the appropriate `.ipynb` or `.md` files within the textbook repository
+- build without unexpected errors or warnings
+
+If you are unable to complete an assignment by its deadline, please let Amanda know as early as possible. Assignments may be modified or reassigned when necessary to keep the textbook project moving.
+
+### Submitting a Draft
+
+When a complete draft is ready for review, create a pull request from your branch to the `dev` branch and assign Amanda Jotte as the reviewer.
+
+Amanda will complete an initial editorial review to identify any major structural, continuity, formatting, or completeness issues. The author may be asked to address these issues before the chapter is circulated for collaborative review.
+
+Once the draft is ready for broader review, it will be merged into the `dev` branch and added to the development build of the textbook.
+
+### Collaborative Review
+
+Drafts that will be discussed at a Textbook Meeting must be available for review before the meeting. Whenever possible, collaborators should have at least one week to read the material.
+
+Comments should be added to the designated Google Doc for the chapter before the meeting. Reviewers should focus on issues that benefit from discussion, including:
+
+- clarity and accessibility for beginning students
+- correctness
+- organization and flow
+- consistency with earlier chapters
+- duplicated or incorrectly reintroduced concepts
+- missing explanations or prerequisites
+- examples, exercises, or applications that could be improved
+- terminology, notation, and coding conventions
+
+Minor copyediting issues should be noted in the document but do not need to take up meeting time.
+
+### Textbook Meetings
+
+Textbook Meetings are intended for editorial decisions, substantive discussion, resolving reviewer comments, identifying blockers, and assigning next steps.
+
+Only drafts and revisions submitted by the established review deadline will be included on the meeting agenda. Work that is not ready for review will be moved to a later meeting rather than reviewed during the meeting without adequate preparation.
+
+Authors should come to the meeting having reviewed comments on their work. Reviewers should complete their assigned reading and comments before the meeting.
+
+At the end of the discussion, the author and editor should have a clear understanding of the revisions that are required and the deadline for completing them.
+
+### Revising a Draft
+
+After collaborative review, the author should address the agreed-upon revisions and update the existing pull request or create a new pull request, as appropriate.
+
+Amanda will review the revisions and determine whether the chapter:
+
+1. is ready to be considered complete,
+2. requires another targeted revision, or
+3. contains an issue that requires additional group discussion.
+
+Revised chapters do not automatically require discussion at another Textbook Meeting. If the agreed-upon changes have been addressed satisfactorily, the chapter can be marked complete without using additional meeting time.
+
+### Completing an Assignment
+
+An assignment is considered complete when:
+
+- the required content has been written
+- agreed-upon revisions have been addressed
+- the chapter follows the textbook's style and continuity guidelines
+- genuinely new terminology and coding concepts have been added to the appropriate glossary files
+- references, links, figures, and citations are complete
+- the content builds successfully
+- the final changes have been approved and merged
+
+Once an assignment is complete, the corresponding GitHub issue and Project item should be updated accordingly.
 
 ## Useful Links
 
