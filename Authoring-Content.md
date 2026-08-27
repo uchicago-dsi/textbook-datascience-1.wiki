@@ -149,7 +149,7 @@ Textbook work is completed through a cycle of drafting, editorial review, collab
 Before beginning an assignment:
 
 1. Review the description and requirements of the assigned GitHub issue
-2. Review the relevant prerequisite chapters or sections and consult the Textbook Continuity Map
+2. Review the relevant prerequisite chapters or sections
 3. Check the existing textbook and glossaries before introducing terms, functions, methods, notation, or concepts as new
 4. Create a branch for your work
 
